@@ -1,0 +1,7 @@
+{
+  "note": "Zero/invalid price (feed outage or uninitialized value). Exercises the positive-price check and guards against divide-by-zero in ratio math.",
+  "price": "0",
+  "conf": "3000000000",
+  "expo": -8,
+  "ageSeconds": 0
+}

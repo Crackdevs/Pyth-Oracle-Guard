@@ -1,0 +1,7 @@
+{
+  "note": "Price ~$65,000 but with a confidence interval of ~$6,500 (10% of price). Exercises the confidence/uncertainty bound check.",
+  "price": "6500000000000",
+  "conf": "650000000000",
+  "expo": -8,
+  "ageSeconds": 0
+}

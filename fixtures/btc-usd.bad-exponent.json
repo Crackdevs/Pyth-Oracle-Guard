@@ -1,0 +1,7 @@
+{
+  "note": "Real value is still ~$65,000 but reported with expo -6 instead of -8. A consumer that assumes a fixed exponent mis-scales this by 100x. Exercises exponent/decimal scaling.",
+  "price": "65000000000",
+  "conf": "30000000",
+  "expo": -6,
+  "ageSeconds": 0
+}

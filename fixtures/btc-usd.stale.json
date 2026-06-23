@@ -1,0 +1,7 @@
+{
+  "note": "Same healthy price as the baseline, but published 24h ago. Exercises the freshness / max-age check.",
+  "price": "6500000000000",
+  "conf": "3000000000",
+  "expo": -8,
+  "ageSeconds": 86400
+}

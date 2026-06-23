@@ -1,0 +1,16 @@
+dtl1
+
+# Clarinet / Vitest build and local artifacts
+**/settings/Mainnet.toml
+**/settings/Testnet.toml
+.cache/**
+history.txt
+
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+coverage
+*.info
+costs-reports.json
+node_modules
